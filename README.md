@@ -1,6 +1,6 @@
 # Arabidopsis spatial DNA methylation
 
-Reproducibility materials for **DNA methylation surrounding transposable elements predicts differential H3K27me3 responses in Arabidopsis** (Igor Kovalchuk, University of Lethbridge), manuscript Draft 4. Release candidate for v1.0.0; not yet published.
+Reproducibility materials for **DNA methylation surrounding transposable elements predicts differential H3K27me3 responses in Arabidopsis** (Igor Kovalchuk, University of Lethbridge), manuscript Draft 4. Reproducibility package v1.0.0.
 
 ## Scientific scope
 
@@ -25,7 +25,7 @@ The gene-expression extension did not improve pooled held-out performance. Origi
 - `make_figures.py`: original publication plotting workflow (earlier numbering and figure layouts; outputs to ignored `publication/`).
 - `scripts/analyze_biology.py`: full L12E biological subgroup calculations and figure generation.
 - `scripts/verify_results.py`: independently recomputes L12E held-out performance, checks against the frozen original folds and validates bootstrap point estimates.
-- `scripts/assemble_local.py`: adds original frozen workflow scripts and primary prediction matrices from the original local project. Run by the author before public release.
+- `scripts/assemble_local.py`: adds original frozen workflow scripts and primary prediction matrices from the original local project. Used to assemble the versioned repository from the frozen analysis workspace.
 
 ## Quick verification
 
@@ -40,7 +40,7 @@ To regenerate the original publication plots (not the exact Draft 4 numbering/la
 
 ## Full analysis and archival data
 
-The compact candidate contains sufficient data to audit the new model comparison and reproduce the biological subgroup analysis. It does not yet contain every original preprocessing and model script or full original prediction matrices. The author must run local assembly before tagging. Large original methylome, BigWig, reference, model-input and intermediate files are not appropriate for normal GitHub Git storage; their exact provenance is recorded in `source_data/provenance/source_input_registry.tsv`. Full archival data and final repository DOI will be released separately. Original workflow paths and software environments (including HPC modules) may require adaptation for other machines. This is not a turnkey raw-read reconstruction package.
+This repository contains the original analysis workflow scripts, full original held-out prediction matrices and the additional spatial-specificity analysis. It contains sufficient data to audit the principal predictive results and reproduce the biological subgroup analysis. Large original methylome, BigWig, reference, model-input and intermediate files are not appropriate for normal GitHub Git storage; their exact provenance is recorded in `source_data/provenance/source_input_registry.tsv`. Full archival data and final repository DOI will be released separately. Original workflow paths and software environments (including HPC modules) may require adaptation for other machines. This is not a turnkey raw-read reconstruction package.
 
 ## Original data citation
 
@@ -48,4 +48,20 @@ Zhao et al. (2022), *DNA methylation underpins the epigenomic landscape regulati
 
 ## License and citation
 
-The author must confirm licensing of original code and derived materials before public release. A license is intentionally not assigned in this candidate. Cite the manuscript and versioned repository/archival DOI when available; see CITATION.cff.
+Original analysis code is licensed under the MIT License. See LICENSE and DATA_LICENSE.md for licensing scope and third-party data conditions. Cite the manuscript and versioned repository/archival DOI when available; see CITATION.cff.
+
+
+## Original computational environment
+
+The `original_workflow/` directory preserves analysis
+scripts from the original computational environment.
+Some scripts require adjustment of project paths,
+HPC modules and software environments before reuse.
+
+The archived raw-read reconstruction workflow has
+not been execution-tested as a standalone portable
+pipeline.
+
+The numerical results and held-out prediction
+summaries were independently checked against the
+frozen analysis snapshot.

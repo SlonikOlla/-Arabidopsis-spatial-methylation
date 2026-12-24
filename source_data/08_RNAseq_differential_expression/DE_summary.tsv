@@ -1,0 +1,4 @@
+contrast	retained_genes	valid_pvalue	valid_padj	FDR_005	up	down	up_LFC1	down_LFC1
+met1_vs_WT	18530	18529	18529	8655	4920	3735	2955	1551
+ddcc_vs_WT	18530	18529	18529	3657	2363	1294	1119	399
+met1_vs_ddcc	18530	18529	18529	7159	3927	3232	1999	1309

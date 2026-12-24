@@ -1,0 +1,53 @@
+{
+  "n_genes": 15761,
+  "chromosomes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "population": "WT-expression-eligible nuclear genes",
+  "targets": [
+    "met1_vs_ddcc_LFC",
+    "met1_vs_WT_LFC",
+    "ddcc_vs_WT_LFC"
+  ],
+  "primary_target": "met1_vs_ddcc_LFC",
+  "ridge_alpha": 100.0,
+  "validation": "leave-one-chromosome-out",
+  "preprocessing": "training-fold only",
+  "histone_pseudocount": 0.1,
+  "histone_minimum_interval_coverage": 0.95,
+  "histone_aggregation": "mean replicate log2 enrichment",
+  "histone_missingness": "both replicates required",
+  "models": {
+    "T0_noHist": 160,
+    "T1_noHist": 190,
+    "T0": 162,
+    "T1": 192,
+    "T1_noCG": 182,
+    "T1_noCHG": 182,
+    "T1_noCHH": 182
+  },
+  "heldout_model_target_evaluations": 105,
+  "mutant_predictors_used": false,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "pyBigWig": "0.3.30"
+  },
+  "inputs": {
+    "L11H/processed/L11H4A2_gene_architecture/gene_architecture_wide.tsv.gz": "1e2b0b3b0d759b0da145d992d6ae61af3f76590416d5f8032f3f45502650ed0a",
+    "L11H/processed/L11H4A2_gene_architecture/feature_definitions.json": "a599056a85170c279fc1db4d70845ffb189adce46856fb2f9638d8dd0718d547",
+    "L11H/processed/results/L11H3_gene_expression/gene_response_targets_QC.tsv": "3b13874d8fd67a0a767e27a6d4f2457a66fd2b12df935047ab10a4b5979a0d24",
+    "L11D/L11D_TE_family_signals.tsv": "4fb2de9b2d1b184fe9b635f966f0193341d5b8e9f6817a6cde1bc7c556c03149",
+    "L11D/tracks/GSM5574952_ML_Col-0_H3K27me3_1.bw": "02431357b2343ffcebb1d49601dc9a74ca6e6cb74d9679818a4c6e8e8be606f0",
+    "L11D/tracks/GSM5574953_ML_Col-0_H3K27me3_2.bw": "00eb3bb5c0c5500c5de7ff9627b7bfc2a7774e946ff2c6cc881815c4263b9eb4",
+    "L11D/tracks/GSM5574960_ML_Col-0_H3K9me2_1.bw": "1bd90d7be65201239b71f06a78cf9a8c4d04dc396eb41e1149dfac234a1df0e5",
+    "L11D/tracks/GSM5574961_ML_Col-0_H3K9me2_2.bw": "41e149a9cb3d3148e799ae6af6c9a715368a667d04493b6cde2f60e1acb26b8e",
+    "L11D/tracks/GSM5574964_ML_Col-0_INPUT_1.bw": "4b410859d9f8b9047d7bc21eaeb76eb74a61e5d7c0e9301d4cbd788e32782346",
+    "L11D/tracks/GSM5574965_ML_Col-0_INPUT_2.bw": "c88c3edd46d391e044e7c02463401c3c607d7fcd6dc67a4b68e38f44f90616e3"
+  }
+}
