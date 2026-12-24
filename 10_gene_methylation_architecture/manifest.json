@@ -1,0 +1,44 @@
+{
+  "expression_eligible": 15841,
+  "nuclear_population": 15761,
+  "annotation_excluded": 80,
+  "intervals": 173371,
+  "minimum_depth": 5,
+  "interval_coordinates": "BED half-open",
+  "flank_orientation": "transcription-relative",
+  "bands": [
+    [
+      0,
+      250
+    ],
+    [
+      250,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      2000
+    ],
+    [
+      2000,
+      5000
+    ]
+  ],
+  "methylome": "WT SRR15859981",
+  "mutant_features_used": false,
+  "response_values_used": false,
+  "T0_numeric_features": 160,
+  "T1_numeric_features": 190,
+  "basal_histone_features_included": false,
+  "inputs": {
+    "L11D/reference/Araport11.20241001.gff.gz": "ed470fe3a7f58cbaed4bcb2fe45a93e3d067e70f894f641f173526ea3f8257d9",
+    "L11E/WGBS/processed/SRR15859981_Q30.deduplicated.CX_report.txt.gz": "48f524d00cfdface3e255038b44ccd932cdc1373429138a8e2c884ec948db49a",
+    "L11D/L11D_TE_family_signals.tsv": "4fb2de9b2d1b184fe9b635f966f0193341d5b8e9f6817a6cde1bc7c556c03149",
+    "L11H/processed/results/L11H3_gene_expression/gene_filter.tsv": "9b1f4ddc7454d87268e266616f1ae0d9c788da19c2e9ce2be9589f85bd9e0875",
+    "L11H/processed/results/L11H3_gene_expression/gene_TPM.tsv": "1bc9e6e1fc0c41e402a475360af868936cb4af512e6db2312cb831794db5af73"
+  }
+}

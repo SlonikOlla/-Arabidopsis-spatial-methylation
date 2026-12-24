@@ -1,0 +1,17 @@
+{
+  "genes": 15841,
+  "population": "WT basal eligible",
+  "normalization": "DESeq2 length-corrected normalized counts",
+  "primary_pseudocount": 1.0,
+  "sensitivity_pseudocounts": [
+    0.1,
+    5.0
+  ],
+  "contrasts": [
+    "met1_vs_ddcc",
+    "met1_vs_WT",
+    "ddcc_vs_WT"
+  ],
+  "independent_pairs_per_configuration": 18,
+  "primary_response": "met1_vs_ddcc"
+}

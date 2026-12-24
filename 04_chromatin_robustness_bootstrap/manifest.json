@@ -1,0 +1,28 @@
+{
+  "target": "met1 minus ddcc",
+  "n_TE": 31133,
+  "configurations": [
+    "original",
+    "cross_A",
+    "cross_B",
+    "no_K27"
+  ],
+  "models": [
+    "P1",
+    "P2",
+    "P2_noCG"
+  ],
+  "bootstrap_iterations": 5000,
+  "seed": 20261219,
+  "block_sizes": [
+    100000,
+    500000,
+    1000000
+  ],
+  "primary_block": 500000,
+  "paired_resampling": true,
+  "models_refitted": false,
+  "original_point_max_error": 2.0816681711721685e-16,
+  "input_sha256": "b9882a2eaddfd7e77a16b31c38e5efd200978593d7891bc5afd63bedc7990778",
+  "script_sha256": "cb7a90d126e32b8fd28ca5305d6e00067a5d75f8e573dbd20b73d4568b90026c"
+}

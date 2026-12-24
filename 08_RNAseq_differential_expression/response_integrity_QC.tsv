@@ -1,0 +1,3 @@
+population	genes	identity_discrepancies	coefficient_discrepancies	both_mutants_zero	identity_discrepancies_zero_explained	maximum_coefficient_discrepancy
+all_DE_genes	18530	209	1	1	209	0.506212278726949
+basal_predictive_genes	15841	1	1	1	1	0.506212278726949

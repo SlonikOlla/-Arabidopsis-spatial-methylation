@@ -1,0 +1,16 @@
+{
+  "screen": "L11E/model_recovery/L11D_TE_screen_reconstructed.tsv",
+  "distance": "L11E/WGBS/processed/L11F_WT_distance_methylation.tsv.gz",
+  "input_sha256": {
+    "L11E/model_recovery/L11D_TE_screen_reconstructed.tsv": "e41ac834f5731d442628532efc006ad83e0dfe90f7fe7e05094fde9a97567d44",
+    "L11E/WGBS/processed/L11F_WT_distance_methylation.tsv.gz": "c0107224bf2b9fd2ce57f5ed7b9f75316b942d73f3a5eb7f8413ab448f86d12a",
+    "L11E/model_recovery/spatial/analyze_fast.py": "b208d1a6a4004dff3f37ab3ae00b1bdc083353f26174a8bac39901839c045c5f",
+    "/mnt/c/IGOR/Papers/Predictive_Epigenetics/L11E/scripts/L11G5C_prospective.py": "c220c97433fdb978c958d25b9e1b1570c85c7229623263a71b028fc6541563b6"
+  },
+  "ridge_alpha": 100,
+  "n_TE": 31133,
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1"
+}

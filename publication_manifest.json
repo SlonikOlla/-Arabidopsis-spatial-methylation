@@ -1,0 +1,11 @@
+{
+  "source_snapshot": "Arabidopsis_frozen_v1",
+  "TE_population": 31189,
+  "gene_population": 15761,
+  "chromatin_predictions": 1122804,
+  "transcription_predictions": 330981,
+  "external_reconstructed_QC_recovered": false,
+  "models_refitted": false,
+  "genes_or_TEs_excluded": false,
+  "source_snapshot_modified": false
+}

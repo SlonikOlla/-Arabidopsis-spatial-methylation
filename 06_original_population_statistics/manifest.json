@@ -1,0 +1,13 @@
+{
+  "bootstrap_iterations": 5000,
+  "seed": 20261219,
+  "block_sizes": [
+    100000,
+    500000,
+    1000000
+  ],
+  "primary_block": 500000,
+  "statistic": "Mean chromosome-level delta R2",
+  "bootstrap": "Paired within chromosome",
+  "models_refitted": false
+}

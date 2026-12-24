@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the repository release and the original experimental publication."
+title: "DNA methylation surrounding transposable elements predicts differential H3K27me3 responses in Arabidopsis"
+authors:
+  - family-names: Kovalchuk
+    given-names: Igor
+    affiliation: University of Lethbridge
+version: 1.0.0
