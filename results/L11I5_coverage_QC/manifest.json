@@ -1,0 +1,20 @@
+{
+  "n_TE": 31189,
+  "TE_sha256": "ea1ae8650fe9b5d74cc3f62acef91db9cfaa694b4e4a74d830fcf4a5edb93e2a",
+  "runs": {
+    "met1_R1": "SRR38670328",
+    "met1_R2": "SRR38670327",
+    "drm2_R1": "SRR38670326",
+    "drm2_R2": "SRR38670325"
+  },
+  "primary_normalization": "CPM",
+  "primary_pseudocount": 0.1,
+  "replicate_spearman_threshold": 0.85,
+  "contrast_spearman_threshold": 0.75,
+  "decision": {
+    "met1_pass": true,
+    "drm2_pass": false,
+    "differential_contrast_pass": false,
+    "external_outcome_GO": false
+  }
+}

@@ -1,0 +1,10 @@
+contrast	pseudocount	comparisons	Pearson median	Spearman median	Sign agreement
+ddcc–WT	0.1000	18	0.6312	0.5696	0.7112
+ddcc –WT	1	18	0.6367	0.5713	0.7112
+ddcc –WT	5	18	0.6509	0.5776	0.7112
+met1–WT	0.1000	18	0.8092	0.7625	0.7881
+met1–WT	1	18	0.8161	0.7637	0.7881
+met1–WT	5	18	0.8223	0.7681	0.7881
+met1–ddcc	0.1000	18	0.6797	0.6770	0.7573
+met1–ddcc	1	18	0.6978	0.6798	0.7573
+met1–ddcc	5	18	0.7169	0.6898	0.7573

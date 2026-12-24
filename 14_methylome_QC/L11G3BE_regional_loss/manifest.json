@@ -1,0 +1,17 @@
+{
+  "files": [
+    "chr1.tsv.gz",
+    "chr2.tsv.gz",
+    "chr3.tsv.gz",
+    "chr4.tsv.gz",
+    "chr5.tsv.gz"
+  ],
+  "reference_rows": 42859747,
+  "depths": [
+    3,
+    5,
+    10
+  ],
+  "dyad": "pooled depth per genotype; both bases in interval; cross-compartment excluded from partition only",
+  "primary": "strand-specific site mean on common callable sites"
+}

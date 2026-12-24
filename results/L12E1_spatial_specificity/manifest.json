@@ -1,0 +1,31 @@
+{
+  "population": 31189,
+  "ridge_alpha": 100,
+  "tissues": [
+    "ML",
+    "YS"
+  ],
+  "target": "met1 minus ddcc H3K27me3",
+  "primary_tissue": "ML",
+  "primary_comparison": "P2 minus Pavg",
+  "validation": "leave-one-chromosome-out",
+  "estimand": "mean chromosome-level R2",
+  "primary_block_bp": 500000,
+  "bootstrap_iterations": 5000,
+  "seed": 20261222,
+  "flank_averaging": "sum methylated reads / sum total reads",
+  "minimum_cytosine_depth": 5,
+  "original_models_reproduced": true,
+  "original_snapshot_modified": false,
+  "feature_counts": {
+    "P1": 149,
+    "Pavg": 152,
+    "Pside": 155,
+    "P2": 179
+  },
+  "inputs": {
+    "L11E/model_recovery/L11D_TE_screen_all_population.tsv": "08dc4526778069a76901caed590423b770f0397cdf1ffd51ac9e14f705dc0b92",
+    "L11E/WGBS/processed/L11F_WT_distance_methylation.tsv.gz": "c0107224bf2b9fd2ce57f5ed7b9f75316b942d73f3a5eb7f8413ab448f86d12a",
+    "L11E/model_recovery/spatial/analyze_fast_full_population.py": "13046c5078ff85faacdccdc00d22d5664b9926835a1174105d969f762f8a82da"
+  }
+}

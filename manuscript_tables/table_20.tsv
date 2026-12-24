@@ -1,0 +1,13 @@
+normalization	pseudocount	pairing	pearson	spearman
+CPM	0.0100	direct	0.1046	0.0806
+CPM	0.0100	crossed	0.3440	0.3038
+CPM	0.1000	direct	0.2719	0.1473
+CPM	0.1000	crossed	0.4705	0.3557
+CPM	1	direct	0.4935	0.2925
+CPM	1	crossed	0.6023	0.4320
+BPnorm	0.0100	direct	0.0965	0.0800
+BPnorm	0.0100	crossed	0.3338	0.3011
+BPnorm	0.1000	direct	0.2328	0.1147
+BPnorm	0.1000	crossed	0.4413	0.3291
+BPnorm	1	direct	0.3993	0.1994
+BPnorm	1	crossed	0.5582	0.3863

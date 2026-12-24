@@ -1,0 +1,24 @@
+{
+  "release": "Arabidopsis_frozen_v1",
+  "created": "2026-12-20T17:42:11.301818+00:00",
+  "primary_TE_population": 31189,
+  "transcription_population": 15761,
+  "model": "Ridge",
+  "alpha": 100,
+  "validation": "leave-one-chromosome-out",
+  "primary_bootstrap_block_bp": 500000,
+  "sensitivity_block_bp": [
+    100000,
+    1000000
+  ],
+  "bootstrap_iterations": 5000,
+  "copied_source_files": 218,
+  "copied_source_bytes": 469528238,
+  "missing_optional_sources": [],
+  "missing_registered_inputs": [],
+  "software": {
+    "python": "3.14.6",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

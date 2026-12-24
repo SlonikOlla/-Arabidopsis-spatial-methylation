@@ -1,0 +1,15 @@
+{
+  "n_TE": 31189,
+  "tracks": [
+    "met1_R1",
+    "met1_R2",
+    "drm2_R1",
+    "drm2_R2",
+    "rdd_R1",
+    "rdd_R2"
+  ],
+  "minimum_coverage": 0.95,
+  "coordinate_system": "BED 0-based half-open",
+  "exact_bigwig_statistics": true,
+  "contrast_status": "Exploratory QC only"
+}

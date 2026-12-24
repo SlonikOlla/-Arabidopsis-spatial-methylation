@@ -1,0 +1,5 @@
+normalization	genotype	n	pearson	spearman	log pearson
+CPM	met1	31,189	0.9829	0.9705	0.9691
+CPM	drm2	31,189	0.8986	0.8391	0.8703
+BPnorm	met1	31,189	0.9829	0.9705	0.9692
+BPnorm	drm2	31,189	0.8986	0.8391	0.8728

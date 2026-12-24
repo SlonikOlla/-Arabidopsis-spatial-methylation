@@ -1,0 +1,17 @@
+tissue	configuration	comparison	ΔR²	95% lower	95% upper	Positive chr.
+ML	original	Spatial	0.0655	0.0370	0.1069	5
+ML	original	Unique CG	0.0360	0.0276	0.0461	5
+ML	cross_A	Spatial	0.0664	0.0392	0.1057	5
+ML	cross_A	Unique CG	0.0367	0.0291	0.0452	5
+ML	cross_B	Spatial	0.0689	0.0388	0.1132	5
+ML	cross_B	Unique CG	0.0388	0.0295	0.0504	5
+ML	no_K27	Spatial	0.1040	0.0743	0.1488	5
+ML	no_K27	Unique CG	0.0686	0.0586	0.0797	5
+YS	original	Spatial	0.0249	-0.0063	0.0547	4
+YS	original	Unique CG	0.0159	-0.0061	0.0335	4
+YS	cross_A	Spatial	0.0251	-0.0066	0.0550	4
+YS	cross_A	Unique CG	0.0163	-0.0059	0.0340	4
+YS	cross_B	Spatial	0.0255	-0.0055	0.0552	4
+YS	cross_B	Unique CG	0.0165	-0.0056	0.0342	4
+YS	no_K27	Spatial	0.0322	-0.0024	0.0617	4
+YS	no_K27	Unique CG	0.0248	0.0014	0.0427	4

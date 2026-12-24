@@ -1,0 +1,78 @@
+
+GSM9743477
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: met1_IP_R1
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683579
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476021
+
+GSM9743478
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: met1_IP_R2
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683580
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476022
+
+GSM9743479
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: drm2_IP_R1
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683581
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476023
+
+GSM9743480
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: drm2_IP_R2
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683582
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476024
+
+GSM9743481
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: rdd_IP_R1
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683583
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476025
+
+GSM9743482
+!Sample_characteristics_ch1 = tissue: Seedlings
+!Sample_extract_protocol_ch1 = For Bislufite-sequencing, DNA was extracted using a standard cetyl trimethylammonium bromide (CTAB)-based protocol. For ChIP-sequencing, Chomartin was extracted using standard protocol and IP was done with Diagenode anti-H3K27me3 antibody. IP and INPUT DNA were eluted, purified before sequencing.
+!Sample_extract_protocol_ch1 = Genomic DNA was subjected to bisulfite conversion followed by library preparation by BGI Genomics using standard whole-genome bisulfite sequencing protocols. Libraries were sequenced with DNBSEQ  in paired-end mode. Chromatin immunoprecipitation (ChIP), DNA was submitted to BGI Genomics for library preparation and high-throughput sequencing according to the manufacturer’s standard protocols. Sequencing libraries were generated from immunoprecipitated DNA and sequenced with DNBSEQ  in 100 bp paired-end.
+!Sample_description = Library name: rdd_IP_R2
+!Sample_data_processing = For Bisulfite-sequencing, adapter and low-quality sequences were trimmed via Trimming Galore 0.6.5. Mapping was performed on the TAIR10 genome annotation via Bismark v0.22.270 and Bowtie2 v2.4.471. Alignments were generated in paired-end mode using default Bismark parameters. PCR duplicates were removed using deduplicate_bismark (Bismark v0.22.2) in paired-end mode.Cytosine methylation extraction was performed using bismark_methylation_extractor v0.22.2 with the following parameters: --paired --bedGraph --CX_context --multicore 6. Methylation calls were extracted for CG, CHG, and CHH sequence contexts. For ChIP-sequencing, adapter trimming and low-quality base removal were performed using Trim Galore! v0.6.4_dev. Reads were aligned to the Arabidopsis thaliana TAIR10 reference genome using BWA v0.7.17-r1188. SAM/BAM processing was performed using Samtools v1.10, BamTools v2.5.1, Picard v2.23.1, and BEDTools v2.29.2. Duplicate reads were identified and removed using Picard tools. Genome-wide coverage tracks were generated using deepTools v3.4.3. H3K27me3-enriched regions were identified using MACS2 v2.2.7.1 with nf-core/chipseq default parameters.
+!Sample_data_processing = Assembly: TAIR10
+!Sample_data_processing = Supplementary files format and content: bigwig files for ChIP and bedgraph files for Bisulfite
+!Sample_library_selection = ChIP
+!Sample_library_strategy = ChIP-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN59683584
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX33476026

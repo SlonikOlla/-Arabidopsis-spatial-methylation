@@ -1,0 +1,47 @@
+{
+  "genes": 15761,
+  "targets": [
+    "met1_vs_ddcc_LFC",
+    "met1_vs_WT_LFC",
+    "ddcc_vs_WT_LFC"
+  ],
+  "comparisons": {
+    "spatial_methylation": [
+      "T1",
+      "T0"
+    ],
+    "unique_spatial_CG": [
+      "T1",
+      "T1_noCG"
+    ],
+    "unique_spatial_CHG": [
+      "T1",
+      "T1_noCHG"
+    ],
+    "unique_spatial_CHH": [
+      "T1",
+      "T1_noCHH"
+    ],
+    "spatial_without_histones": [
+      "T1_noHist",
+      "T0_noHist"
+    ],
+    "basal_histones": [
+      "T0",
+      "T0_noHist"
+    ]
+  },
+  "iterations": 5000,
+  "block_sizes": [
+    100000,
+    500000,
+    1000000
+  ],
+  "primary_block_size": 500000,
+  "seed": 20261220,
+  "block_assignment": "gene midpoint",
+  "bootstrap": "paired within-chromosome blocks",
+  "models_refitted": false,
+  "genes_excluded": false,
+  "original_point_estimates_verified": true
+}

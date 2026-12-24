@@ -1,0 +1,22 @@
+target	model	Skill
+ddcc–WT	T0	-0.7371
+ddcc –WT	T0_noHist	-0.7311
+ddcc –WT	T1	-0.5766
+ddcc –WT	T1_noCG	-0.5942
+ddcc –WT	T1_noCHG	-0.6124
+ddcc –WT	T1_noCHH	-0.7019
+ddcc –WT	T1_noHist	-0.5656
+met1–WT	T0	-0.4256
+met1–WT	T0_noHist	-0.3321
+met1–WT	T1	-0.2853
+met1–WT	T1_noCG	-0.2858
+met1–WT	T1_noCHG	-0.2923
+met1–WT	T1_noCHH	-0.3378
+met1–WT	T1_noHist	-0.2040
+met1–ddcc	T0	-0.0381
+met1–ddcc	T0_noHist	-0.0486
+met1–ddcc	T1	-0.0465
+met1–ddcc	T1_noCG	-0.0432
+met1–ddcc	T1_noCHG	-0.0481
+met1–ddcc	T1_noCHH	-0.0444
+met1–ddcc	T1_noHist	-0.0816

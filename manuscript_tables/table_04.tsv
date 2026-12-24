@@ -1,0 +1,7 @@
+comparison	ΔR²	95% lower	95% upper
+spatial methylation	-0.0085	-0.0235	0.0011
+unique spatial CG	-0.0033	-0.0104	0.0016
+unique spatial CHG	0.0016	-0.0053	0.0108
+unique spatial CHH	-0.0021	-0.0084	0.0030
+spatial without histones	-0.0330	-0.0967	0.0012
+basal histones	0.0105	0.0008	0.0236

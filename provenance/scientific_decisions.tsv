@@ -1,0 +1,16 @@
+component	decision	rationale
+PRIMARY_POPULATION	31189 TEs	Full population replaces historical 31133 TEs.
+PRIMARY_CHROMATIN_TARGET	ML H3K27me3 met1 minus ddcc	Differential perturbation response.
+MODEL	Ridge alpha=100	No retrospective hyperparameter optimization.
+VALIDATION	Leave-one-chromosome-out	All five nuclear chromosomes retained.
+STATISTICS	5000 paired spatial bootstrap iterations	500 kb primary; 100 kb and 1 Mb sensitivity.
+BASAL_ARCHITECTURE	Supported in mature leaves	Primary spatial methylation increment.
+SPATIAL_CG	Supported in mature leaves	Unique contribution conditional on other contexts.
+YOUNG_SHOOTS	Inconclusive	Positive point estimate; interval includes zero.
+METHYLATION_LOSS	No material incremental improvement	Observed loss conditional on basal architecture.
+EXTERNAL_HURE	NO-GO	Insufficient differential contrast reproducibility.
+TRANSCRIPTION_POPULATION	15761 nuclear genes	Selected using WT expression and annotation.
+TRANSCRIPTION_PREDICTION	Not supported	No useful spatial contribution under tested framework.
+CROSS_LAYER_INTEGRATION	Not tested	Discontinued after negative transcriptional result.
+CHROMOSOME_3	Retained	No post hoc chromosome or outlier exclusions.
+DISCOVERY_PHASE	CLOSED	Proceed to publication preparation.

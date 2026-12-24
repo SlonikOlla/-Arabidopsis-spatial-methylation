@@ -1,0 +1,27 @@
+{
+  "reference_rows": 43080080,
+  "chromosomes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "Mt",
+    "Pt"
+  ],
+  "inputs": [
+    "L11E/WGBS/processed/SRR15859981_Q30.deduplicated.CX_report.txt.gz",
+    "L11E/WGBS/processed/SRR15859983_Q30.deduplicated.CX_report.txt.gz"
+  ],
+  "context_codes": {
+    "0": "CG",
+    "1": "CHG",
+    "2": "CHH"
+  },
+  "strand_codes": {
+    "0": "+",
+    "1": "-"
+  },
+  "coordinate_system": "1-based cytosine coordinate",
+  "fixture": false
+}

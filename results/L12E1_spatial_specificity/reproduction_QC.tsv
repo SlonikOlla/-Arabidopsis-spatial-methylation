@@ -1,0 +1,2 @@
+observed_max_abs_error	prediction_max_abs_error	fold_R2_max_abs_error	status
+0.0	1.6129320101754274e-12	1.8207657603852567e-14	PASS
